@@ -1,1 +1,1 @@
-window.CFG={url:"https://vbpvsevznzubaxyjxifw.supabase.co",key:"sb_publishable_XLIfntzEAwZVNDxLQLXIgg_xksCfbYq"};
+window.CFG={url:"https://vbpvsevznzubaxyjxifw.supabase.co",key:"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InZicHZzZXZ6bnp1YmF4eWp4aWZ3Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTcwOTE5OTUsImV4cCI6MjExMjY2Nzk5NX0.ymvYxaFpgf_gS2aJKqU4mNSwJlvGV7sQYHohbHzDDHg"};
